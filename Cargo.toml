@@ -1,0 +1,13 @@
+[package]
+name = "duchamp"
+version = "0.1.0"
+edition = "2021"
+description = "Pure-Rust immediate-mode demo contract, GeometryLogger, camera, and parameter schema for libgaudi."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/apetrock/duchamp"
+homepage = "https://apetrock.github.io/#/libgaudi"
+readme = "README.md"
+keywords = ["geometry", "visualization", "camera", "demo", "graphics"]
+categories = ["graphics", "rendering", "visualization"]
+
+[dependencies]
